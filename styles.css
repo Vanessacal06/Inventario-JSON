@@ -1,0 +1,168 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background: linear-gradient(135deg, #ffe4ec, #fdf2f8);
+  font-family: "Poppins", sans-serif;
+  padding: 30px;
+  color: #5b214a;
+}
+
+/* TITULO */
+
+h1{
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 40px;
+  color: #c2185b;
+  text-shadow: 2px 2px 8px rgba(255,255,255,0.8);
+}
+
+/* BUSCADOR */
+
+section{
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+section input{
+  width: 320px;
+  background: #fff0f6;
+}
+
+/* FORMULARIO */
+
+main{
+  width: 90%;
+  margin: auto;
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(255,105,180,0.2);
+  border: 2px solid #ffd6e7;
+}
+
+/* INPUTS */
+
+input{
+  padding: 14px;
+  margin: 10px;
+  width: 200px;
+  border: 2px solid #f8bbd0;
+  border-radius: 12px;
+  background: #fff;
+  font-size: 14px;
+  transition: 0.3s;
+  color: #6a1b4d;
+}
+
+input:focus{
+  outline: none;
+  border-color: #ec4899;
+  box-shadow: 0 0 10px rgba(236,72,153,0.4);
+  transform: scale(1.03);
+}
+
+/* BOTONES */
+
+button{
+  padding: 13px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #ec4899, #f472b6);
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(236,72,153,0.3);
+}
+
+button:hover{
+  transform: translateY(-3px) scale(1.05);
+  background: linear-gradient(135deg, #db2777, #ec4899);
+}
+
+/* TABLA */
+
+table{
+  width: 90%;
+  margin: 35px auto;
+  border-collapse: collapse;
+  background: rgba(255,255,255,0.85);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(236,72,153,0.2);
+}
+
+/* ENCABEZADO */
+
+th{
+  background: linear-gradient(135deg, #ec4899, #f472b6);
+  color: white;
+  padding: 16px;
+  font-size: 15px;
+  letter-spacing: 1px;
+}
+
+/* CELDAS */
+
+td{
+  padding: 14px;
+  text-align: center;
+  border-bottom: 1px solid #fbcfe8;
+  color: #6a1b4d;
+}
+
+/* EFECTO HOVER */
+
+tr:hover{
+  background: #fff1f7;
+  transition: 0.3s;
+}
+
+/* BOTONES TABLA */
+
+td button:first-child{
+  background: linear-gradient(135deg, #a855f7, #d946ef);
+}
+
+td button:last-child{
+  background: linear-gradient(135deg, #fb7185, #f43f5e);
+}
+
+td button:first-child:hover{
+  background: linear-gradient(135deg, #9333ea, #c026d3);
+}
+
+td button:last-child:hover{
+  background: linear-gradient(135deg, #e11d48, #be123c);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  input{
+    width: 100%;
+  }
+
+  main{
+    width: 100%;
+  }
+
+  table{
+    width: 100%;
+    font-size: 12px;
+  }
+
+  button{
+    width: 100%;
+  }
+}

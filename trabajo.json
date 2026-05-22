@@ -1,0 +1,17 @@
+[
+  {
+    "codigo": 100,
+    "nombre": "Laptop",
+    "categoria": "Tecnologia",
+    "precio": 2500,
+    "cantidad": 10
+  },
+
+  {
+    "codigo": 101,
+    "nombre": "Mouse",
+    "categoria": "Accesorios",
+    "precio": 60,
+    "cantidad": 25
+  }
+]
